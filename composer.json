@@ -1,0 +1,61 @@
+{
+    "name": "threegeeks/geekads-laravel",
+    "description": "Laravel integration for GeekAds WhatsApp: facade, notification channel, webhook middleware and test fake.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "laravel",
+        "whatsapp",
+        "notifications",
+        "otp",
+        "geekads"
+    ],
+    "homepage": "https://ads.3geeks.in",
+    "authors": [
+        {
+            "name": "Three Geeks Websolution",
+            "homepage": "https://3geeks.in"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/saikatbepari/geekads-laravel/issues",
+        "source": "https://github.com/saikatbepari/geekads-laravel",
+        "docs": "https://github.com/saikatbepari/geekads-laravel#readme"
+    },
+    "require": {
+        "php": "^8.2",
+        "illuminate/http": "^11.0|^12.0|^13.0",
+        "illuminate/notifications": "^11.0|^12.0|^13.0",
+        "illuminate/support": "^11.0|^12.0|^13.0",
+        "threegeeks/geekads-php": "^1.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0|^10.0|^11.0",
+        "phpunit/phpunit": "^11.0|^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "GeekAds\\Laravel\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "GeekAds\\Laravel\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "GeekAds\\Laravel\\GeekAdsServiceProvider"
+            ],
+            "aliases": {
+                "GeekAds": "GeekAds\\Laravel\\Facades\\GeekAds"
+            }
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
